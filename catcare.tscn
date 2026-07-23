@@ -71,10 +71,12 @@ offset_right = -238.49826
 offset_bottom = -206.11101
 
 [node name="Wardrobe" type="Sprite2D" parent="." unique_id=1015716168]
+visible = false
 position = Vector2(887, 572)
 texture = ExtResource("11_elc01")
 
 [node name="mouse_toy" type="Sprite2D" parent="." unique_id=1010470991]
+visible = false
 position = Vector2(289, 556)
 scale = Vector2(0.375, 0.375)
 texture = ExtResource("9_wyppw")
@@ -91,6 +93,7 @@ offset_right = -265.7867
 offset_bottom = -171.11179
 
 [node name="cat_treats" type="Sprite2D" parent="." unique_id=1638564757]
+visible = false
 position = Vector2(584, 586)
 scale = Vector2(0.795, 0.795)
 texture = ExtResource("10_asqux")
