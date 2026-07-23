@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="CIEE-game-project"
+run/main_scene="res://catcare.tscn"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
 

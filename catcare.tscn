@@ -1,0 +1,137 @@
+[gd_scene format=3 uid="uid://cj2f2g0ab2dho"]
+
+[ext_resource type="Script" uid="uid://dylaypylvd5g6" path="res://catcare.gd" id="1_1ufvm"]
+[ext_resource type="Texture2D" uid="uid://jgcnx27mwanw" path="res://yellowroom.png" id="1_860xh"]
+[ext_resource type="Texture2D" uid="uid://ddpns4p4hvyn" path="res://catbed.png" id="2_vc167"]
+[ext_resource type="Texture2D" uid="uid://cyjamom4tj3g7" path="res://catplaceholder.png" id="3_n77ab"]
+[ext_resource type="Texture2D" uid="uid://bb5t0nq32uubs" path="res://heartbubble.webp" id="4_5x4ql"]
+[ext_resource type="Texture2D" uid="uid://bpek6b5d5n8p2" path="res://0-removebg-preview.png" id="7_860xh"]
+[ext_resource type="Texture2D" uid="uid://3485auxp7ut7" path="res://litterbox-removebg-preview.png" id="8_i8u20"]
+[ext_resource type="Texture2D" uid="uid://d254rifu8fo4c" path="res://mouse-toy.png" id="9_wyppw"]
+[ext_resource type="Texture2D" uid="uid://bc50q5fma662w" path="res://cat-treats.png" id="10_asqux"]
+[ext_resource type="Texture2D" uid="uid://7r3kiu2b30gm" path="res://icon.svg" id="11_elc01"]
+[ext_resource type="Texture2D" uid="uid://b52mfeyq62ft4" path="res://poo.png" id="12_ls6tf"]
+
+[node name="CatCare" type="Node2D" unique_id=79183247]
+script = ExtResource("1_1ufvm")
+
+[node name="room" type="Sprite2D" parent="." unique_id=2003833106]
+position = Vector2(575.25, 323.5)
+scale = Vector2(2.4978306, 2.6219513)
+texture = ExtResource("1_860xh")
+
+[node name="cat_bed" type="Sprite2D" parent="." unique_id=1125952168]
+position = Vector2(594, 471.99997)
+scale = Vector2(0.6764706, 0.6764706)
+texture = ExtResource("2_vc167")
+
+[node name="cat" type="Sprite2D" parent="." unique_id=771293732]
+position = Vector2(601, 369)
+scale = Vector2(0.54219407, 0.54219407)
+texture = ExtResource("3_n77ab")
+
+[node name="heart_bubble" type="Sprite2D" parent="cat" unique_id=1830358935]
+visible = false
+position = Vector2(295.0973, -228.7005)
+scale = Vector2(0.22113478, 0.22113478)
+texture = ExtResource("4_5x4ql")
+
+[node name="Button" type="TextureButton" parent="cat" unique_id=1014338097]
+anchors_preset = -1
+anchor_left = 0.24900001
+anchor_top = 0.085
+anchor_right = 0.76000005
+anchor_bottom = 0.564
+offset_left = -282.1739
+offset_top = -278.2122
+offset_right = -207.15823
+offset_bottom = -215.69394
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="litter_box" type="Sprite2D" parent="." unique_id=1635485351]
+position = Vector2(218.99998, 438.99997)
+scale = Vector2(0.632, 0.632)
+texture = ExtResource("8_i8u20")
+
+[node name="FoodBowl" type="Sprite2D" parent="." unique_id=196829168]
+position = Vector2(1041, 471)
+scale = Vector2(0.29247564, 0.2924756)
+texture = ExtResource("7_860xh")
+
+[node name="Button" type="TextureButton" parent="FoodBowl" unique_id=754039091]
+anchors_preset = -1
+anchor_left = 0.043
+anchor_top = 0.26500002
+anchor_right = 0.82800007
+anchor_bottom = 0.96500003
+offset_left = -292.74698
+offset_top = -269.87714
+offset_right = -238.49826
+offset_bottom = -206.11101
+
+[node name="Wardrobe" type="Sprite2D" parent="." unique_id=1015716168]
+position = Vector2(887, 572)
+texture = ExtResource("11_elc01")
+
+[node name="mouse_toy" type="Sprite2D" parent="." unique_id=1010470991]
+position = Vector2(289, 556)
+scale = Vector2(0.375, 0.375)
+texture = ExtResource("9_wyppw")
+
+[node name="Button" type="TextureButton" parent="mouse_toy" unique_id=454494465]
+anchors_preset = -1
+anchor_left = 0.123
+anchor_top = 0.28500003
+anchor_right = 0.66
+anchor_bottom = 0.84700006
+offset_left = -313.436
+offset_top = -217.30838
+offset_right = -265.7867
+offset_bottom = -171.11179
+
+[node name="cat_treats" type="Sprite2D" parent="." unique_id=1638564757]
+position = Vector2(584, 586)
+scale = Vector2(0.795, 0.795)
+texture = ExtResource("10_asqux")
+
+[node name="Button" type="TextureButton" parent="cat_treats" unique_id=996459397]
+anchors_preset = -1
+anchor_left = 0.017
+anchor_top = 0.17
+anchor_right = 0.95000005
+anchor_bottom = 0.90700006
+offset_left = -152.35478
+offset_top = -49.53441
+offset_right = -152.64305
+offset_bottom = -49.54148
+
+[node name="litterbox_bubble" type="Sprite2D" parent="." unique_id=740384208]
+visible = false
+position = Vector2(222.00002, 314)
+scale = Vector2(0.41823536, 0.4182353)
+texture = ExtResource("12_ls6tf")
+
+[node name="Button" type="LinkButton" parent="litterbox_bubble" unique_id=2019814578]
+anchors_preset = -1
+anchor_left = 0.125
+anchor_top = 0.171
+anchor_right = 0.83300006
+anchor_bottom = 0.679
+offset_left = -261.1099
+offset_top = -256.78192
+offset_right = -189.61725
+offset_bottom = -176.19804
+
+[node name="foodTimer" type="Timer" parent="." unique_id=1915980094]
+wait_time = 10.0
+autostart = true
+
+[node name="heartTimer" type="Timer" parent="." unique_id=102389460]
+wait_time = 1.5
+one_shot = true
+
+[connection signal="pressed" from="cat/Button" to="." method="_on_cat_button_pressed"]
+[connection signal="pressed" from="FoodBowl/Button" to="." method="_on_food_button_pressed"]
+[connection signal="timeout" from="foodTimer" to="." method="_on_food_timer_timeout"]
+[connection signal="timeout" from="heartTimer" to="." method="_on_heart_timer_timeout"]
