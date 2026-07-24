@@ -3,6 +3,7 @@ extends Node2D
 @onready var bowl = $FoodBowl
 @onready var heart = $cat/heart_bubble
 @onready var heart_timer = $heartTimer
+@onready var litter_warning = $litter_icon
 
 var happiness = 50
 
@@ -14,9 +15,20 @@ var bowl_textures = [
 	preload("res://100-removebg-preview.png")
 ]
 
+var litter_icon_textures = [
+	preload("res://litter_icon.png"),
+	preload("res://litter_icon_urgent.png")
+]
+
 var food_level = 4
+var litter_level = 0
+const MAX_LITTER = 10
+const LITTER_WARNING = 5
+const LITTER_URGENT = MAX_LITTER
 
 func _ready():
+	update_bowl()
+	litter_warning.visible = false
 	update_bowl()
 
 func update_bowl():

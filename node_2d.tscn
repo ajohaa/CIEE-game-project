@@ -1,3 +1,10 @@
 [gd_scene format=3 uid="uid://7qph4um5pabh"]
 
-[node name="Node2D" type="Node2D" unique_id=1760199671]
+[ext_resource type="Texture2D" uid="uid://cu6us1pw6xcya" path="res://sandbg.webp" id="1_wtcfe"]
+
+[node name="litter" type="Node2D" unique_id=1760199671]
+
+[node name="Sandbg" type="Sprite2D" parent="." unique_id=898671428]
+position = Vector2(575.5, 326.5)
+scale = Vector2(2.4324894, 2.0537975)
+texture = ExtResource("1_wtcfe")
